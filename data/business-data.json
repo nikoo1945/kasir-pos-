@@ -1,0 +1,1137 @@
+{
+  "menu": [
+    {
+      "KodeMenu": "M1",
+      "NamaProduk": "Makroni Pedas/Asin",
+      "Harga": 7000.0,
+      "Stok": 50.0,
+      "Kategori": "Cemilan",
+      "Foto": "[https://images.unsplash.com/photo-1599487484170-7c1e6965823c](https://images.unsplash.com/photo-1599487484170-7c1e6965823c)"
+    },
+    {
+      "KodeMenu": "M2",
+      "NamaProduk": "Keripik Kaca",
+      "Harga": 7000.0,
+      "Stok": 50.0,
+      "Kategori": "Cemilan",
+      "Foto": "[https://images.unsplash.com/photo-1566478989037-eec170784d0b](https://images.unsplash.com/photo-1566478989037-eec170784d0b)"
+    },
+    {
+      "KodeMenu": "M3",
+      "NamaProduk": "Seblak Kering Mix",
+      "Harga": 7000.0,
+      "Stok": 50.0,
+      "Kategori": "Cemilan",
+      "Foto": "[https://images.unsplash.com/photo-1621996346565-e3d5d6281298](https://images.unsplash.com/photo-1621996346565-e3d5d6281298)"
+    },
+    {
+      "KodeMenu": "M4",
+      "NamaProduk": "Basreng Pedas Daun Jeruk",
+      "Harga": 7000.0,
+      "Stok": 50.0,
+      "Kategori": "Cemilan",
+      "Foto": "[https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba](https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba)"
+    }
+  ],
+  "Products": [
+    {
+      "ProductID": "P-8D04366D00",
+      "Name": "Basreng Pedas Daun Jeruk",
+      "Category": "Basreng",
+      "Price": 7000.0,
+      "Unit": "pcs",
+      "Stock": 42.0,
+      "SoldCount": 30.0,
+      "Description": "Irisan bakso goreng renyah bumbu cabai rawit & daun jeruk segar.",
+      "ImageSeed": "basreng-daun-jeruk",
+      "Active": true,
+      "Deleted": false,
+      "SortOrder": 1.0,
+      "CreatedAt": "2026-11-18 20:43:20",
+      "UpdatedAt": "2026-11-18 20:43:20"
+    },
+    {
+      "ProductID": "P-81144767B1",
+      "Name": "Makaroni Pedas Crispy",
+      "Category": "Makroni",
+      "Price": 7000.0,
+      "Unit": "pcs",
+      "Stock": 28.0,
+      "SoldCount": 28.0,
+      "Description": "Makaroni spiral garing ekstra gurih pedas nendang.",
+      "ImageSeed": "makaroni-crispy",
+      "Active": true,
+      "Deleted": false,
+      "SortOrder": 2.0,
+      "CreatedAt": "2026-11-18 20:43:20",
+      "UpdatedAt": "2026-11-18 20:43:20"
+    },
+    {
+      "ProductID": "P-C5B5F35013",
+      "Name": "Seblak Kering Mix",
+      "Category": "Seblak Kering",
+      "Price": 5000.0,
+      "Unit": "pcs",
+      "Stock": 18.0,
+      "SoldCount": 72.0,
+      "Description": "Perpaduan kerupuk mawar & siomay mini aroma kencur pedas.",
+      "ImageSeed": "seblak-kering-mix",
+      "Active": true,
+      "Deleted": false,
+      "SortOrder": 3.0,
+      "CreatedAt": "2026-11-18 20:43:20",
+      "UpdatedAt": "2026-11-24 17:27:46"
+    },
+    {
+      "ProductID": "P-9F79629228",
+      "Name": "Keripik Kaca Ekstra Pedas",
+      "Category": "Keripik Kaca",
+      "Price": 7000.0,
+      "Unit": "pcs",
+      "Stock": 35.0,
+      "SoldCount": 22.0,
+      "Description": "Keripik singkong bening renyah cabe bubuk spesial.",
+      "ImageSeed": "keripik-kaca",
+      "Active": true,
+      "Deleted": false,
+      "SortOrder": 4.0,
+      "CreatedAt": "2026-11-18 20:43:20",
+      "UpdatedAt": "2026-11-18 20:43:20"
+    }
+  ],
+  "Orders": [
+    {
+      "OrderID": "O-C1E7AF7EC7",
+      "OrderNo": "PSN-20261119-001",
+      "OrderDate": "2026-11-19",
+      "CreatedAt": "2026-11-19 18:28:38",
+      "BuyerName": "nasywa xi-10",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "DIBATALKAN",
+      "Total": 6000.0,
+      "Note": null,
+      "CancelledAt": "2026-11-19 19:06:54",
+      "UpdatedAt": "2026-11-19 19:06:54"
+    },
+    {
+      "OrderID": "O-C25D9344B3",
+      "OrderNo": "PSN-20261119-002",
+      "OrderDate": "2026-11-19",
+      "CreatedAt": "2026-11-19 19:07:17",
+      "BuyerName": "nasywa XI-10",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "SELESAI",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 08:33:05"
+    },
+    {
+      "OrderID": "O-493D60ED92",
+      "OrderNo": "PSN-20261119-003",
+      "OrderDate": "2026-11-19",
+      "CreatedAt": "2026-11-19 19:13:21",
+      "BuyerName": "mecca xi-10",
+      "PaymentMethod": "QRIS",
+      "OrderStatus": "SELESAI",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 09:02:26"
+    },
+    {
+      "OrderID": "O-A429E3C77E",
+      "OrderNo": "PSN-20261119-004",
+      "OrderDate": "2026-11-19",
+      "CreatedAt": "2026-11-19 19:27:56",
+      "BuyerName": "Satrio",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "DIBATALKAN",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": "2026-11-20 08:33:19",
+      "UpdatedAt": "2026-11-20 08:33:19"
+    },
+    {
+      "OrderID": "O-006FADD8DB",
+      "OrderNo": "PSN-20261119-005",
+      "OrderDate": "2026-11-19",
+      "CreatedAt": "2026-11-19 19:35:08",
+      "BuyerName": "rian sigma sigma boy",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "SELESAI",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 08:32:12"
+    },
+    {
+      "OrderID": "O-19541D2684",
+      "OrderNo": "PSN-20261119-006",
+      "OrderDate": "2026-11-19",
+      "CreatedAt": "2026-11-19 19:37:31",
+      "BuyerName": "rian xi-10",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "DIBATALKAN",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": "2026-11-19 19:46:50",
+      "UpdatedAt": "2026-11-19 19:46:50"
+    },
+    {
+      "OrderID": "O-4870DDEA88",
+      "OrderNo": "PSN-20261119-007",
+      "OrderDate": "2026-11-19",
+      "CreatedAt": "2026-11-19 21:26:46",
+      "BuyerName": "pak anas",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "SELESAI",
+      "Total": 10000.0,
+      "Note": "bayar di belakang",
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 08:33:52"
+    },
+    {
+      "OrderID": "O-0A0BC7B52B",
+      "OrderNo": "PSN-20261120-001",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 06:49:27",
+      "BuyerName": "Satrio xi-12",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "SELESAI",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 08:32:45"
+    },
+    {
+      "OrderID": "O-3B1EC5C4D5",
+      "OrderNo": "PSN-20261120-002",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 08:31:36",
+      "BuyerName": "Raka XI-12",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "SELESAI",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 08:32:53"
+    },
+    {
+      "OrderID": "O-044BD5E130",
+      "OrderNo": "PSN-20261120-003",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 08:31:51",
+      "BuyerName": "Riza XI-12",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "DIPROSES",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 08:32:57"
+    },
+    {
+      "OrderID": "O-35BB639E80",
+      "OrderNo": "PSN-20261120-004",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 08:54:14",
+      "BuyerName": "Syifa XI-10",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "SELESAI",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 08:54:34"
+    },
+    {
+      "OrderID": "O-86A807F0F9",
+      "OrderNo": "PSN-20261120-005",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 18:37:18",
+      "BuyerName": "yalud",
+      "PaymentMethod": "QRIS",
+      "OrderStatus": "BARU",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 18:37:18"
+    },
+    {
+      "OrderID": "O-76B84E356E",
+      "OrderNo": "PSN-20261120-006",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 18:37:37",
+      "BuyerName": "rulif",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "BARU",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 18:37:37"
+    },
+    {
+      "OrderID": "O-68444ED7BA",
+      "OrderNo": "PSN-20261120-007",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 18:37:58",
+      "BuyerName": "hasna",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "BARU",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 18:37:58"
+    },
+    {
+      "OrderID": "O-E17B943F24",
+      "OrderNo": "PSN-20261120-008",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 18:38:12",
+      "BuyerName": "mutia",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "BARU",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 18:38:12"
+    },
+    {
+      "OrderID": "O-E8AC1D310D",
+      "OrderNo": "PSN-20261120-009",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 18:38:23",
+      "BuyerName": "dimas",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "BARU",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 18:38:23"
+    },
+    {
+      "OrderID": "O-097911F0B7",
+      "OrderNo": "PSN-20261120-010",
+      "OrderDate": "2026-11-20",
+      "CreatedAt": "2026-11-20 18:38:39",
+      "BuyerName": "rama",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "BARU",
+      "Total": 5000.0,
+      "Note": "utang",
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-20 18:38:39"
+    },
+    {
+      "OrderID": "O-BE14C9E58D",
+      "OrderNo": "PSN-20261121-001",
+      "OrderDate": "2026-11-21",
+      "CreatedAt": "2026-11-21 07:25:12",
+      "BuyerName": "Hasna XI-12",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "SELESAI",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-21 07:31:48"
+    },
+    {
+      "OrderID": "O-CC2846BDD5",
+      "OrderNo": "PSN-20261121-002",
+      "OrderDate": "2026-11-21",
+      "CreatedAt": "2026-11-21 07:25:28",
+      "BuyerName": "Azam XI-12",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "SELESAI",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-21 07:31:58"
+    },
+    {
+      "OrderID": "O-98B7ED0DF9",
+      "OrderNo": "PSN-20261121-003",
+      "OrderDate": "2026-11-21",
+      "CreatedAt": "2026-11-21 07:31:29",
+      "BuyerName": "Raka XI-12",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "SELESAI",
+      "Total": 10000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-21 07:32:06"
+    },
+    {
+      "OrderID": "O-93D1F84529",
+      "OrderNo": "PSN-20261124-001",
+      "OrderDate": "2026-11-24",
+      "CreatedAt": "2026-11-24 17:27:46",
+      "BuyerName": "nico",
+      "PaymentMethod": "TUNAI",
+      "OrderStatus": "BARU",
+      "Total": 5000.0,
+      "Note": null,
+      "CancelledAt": null,
+      "UpdatedAt": "2026-11-24 17:27:46"
+    }
+  ],
+  "OrderDetails": [
+    {
+      "DetailID": "D-55FAD5F16D",
+      "OrderID": "O-C1E7AF7EC7",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 6000.0,
+      "Subtotal": 6000.0
+    },
+    {
+      "DetailID": "D-11177598CC",
+      "OrderID": "O-C25D9344B3",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-95BFDF2B80",
+      "OrderID": "O-493D60ED92",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-65C61CC578",
+      "OrderID": "O-A429E3C77E",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-588BC78471",
+      "OrderID": "O-006FADD8DB",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-E3B795BB3F",
+      "OrderID": "O-19541D2684",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-DE505E3D3E",
+      "OrderID": "O-4870DDEA88",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 2.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 10000.0
+    },
+    {
+      "DetailID": "D-8A9955D5F0",
+      "OrderID": "O-0A0BC7B52B",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-4011F8236E",
+      "OrderID": "O-3B1EC5C4D5",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-A408404A47",
+      "OrderID": "O-044BD5E130",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-DDA413F051",
+      "OrderID": "O-35BB639E80",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-F0EECE09B4",
+      "OrderID": "O-86A807F0F9",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-1543FA3E6F",
+      "OrderID": "O-76B84E356E",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-AFFF9ACEEE",
+      "OrderID": "O-68444ED7BA",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-98A44EDC4D",
+      "OrderID": "O-E17B943F24",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-2C16A0D6A6",
+      "OrderID": "O-E8AC1D310D",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-C6A449EC37",
+      "OrderID": "O-097911F0B7",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-BB4E98B1FE",
+      "OrderID": "O-BE14C9E58D",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-12D9657BA5",
+      "OrderID": "O-CC2846BDD5",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    },
+    {
+      "DetailID": "D-B157DFBCD1",
+      "OrderID": "O-98B7ED0DF9",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 2.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 10000.0
+    },
+    {
+      "DetailID": "D-363E9ADDF6",
+      "OrderID": "O-93D1F84529",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Qty": 1.0,
+      "UnitPrice": 5000.0,
+      "Subtotal": 5000.0
+    }
+  ],
+  "StockMutations": [
+    {
+      "MutationID": "M-353EC3AC63",
+      "Timestamp": "2026-11-19 17:01:15",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 25.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-200EFD5343",
+      "Timestamp": "2026-11-19 17:01:18",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 25.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-5860D13C45",
+      "Timestamp": "2026-11-19 17:02:18",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-E880412A5C",
+      "Timestamp": "2026-11-19 17:02:19",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-053F7303F1",
+      "Timestamp": "2026-11-19 17:03:44",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 10.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-077DC9EFD6",
+      "Timestamp": "2026-11-19 17:04:05",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 10.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-A6EE3560E5",
+      "Timestamp": "2026-11-19 17:04:22",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 10.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-4922C960FF",
+      "Timestamp": "2026-11-19 17:04:42",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 10.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-2632974CC9",
+      "Timestamp": "2026-11-19 17:04:59",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 1.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-7CFD8C391D",
+      "Timestamp": "2026-11-19 17:05:20",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 1.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-390257E1DC",
+      "Timestamp": "2026-11-19 18:28:38",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261119-001",
+      "RefID": "PSN-20261119-001"
+    },
+    {
+      "MutationID": "M-1EC8A514F9",
+      "Timestamp": "2026-11-19 19:06:54",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 1.0,
+      "Reason": "RETUR_KONSUMEN",
+      "Note": "Pembatalan PSN-20261119-001",
+      "RefID": "PSN-20261119-001"
+    },
+    {
+      "MutationID": "M-6EC74895C2",
+      "Timestamp": "2026-11-19 19:07:17",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261119-002",
+      "RefID": "PSN-20261119-002"
+    },
+    {
+      "MutationID": "M-9BE4A77F3A",
+      "Timestamp": "2026-11-19 19:13:21",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261119-003",
+      "RefID": "PSN-20261119-003"
+    },
+    {
+      "MutationID": "M-BA08561304",
+      "Timestamp": "2026-11-19 19:17:01",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 10.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-23A09485F1",
+      "Timestamp": "2026-11-19 19:17:31",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 5.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-2DEF0DAE22",
+      "Timestamp": "2026-11-19 19:27:56",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261119-004",
+      "RefID": "PSN-20261119-004"
+    },
+    {
+      "MutationID": "M-CC502C5D72",
+      "Timestamp": "2026-11-19 19:35:08",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261119-005",
+      "RefID": "PSN-20261119-005"
+    },
+    {
+      "MutationID": "M-280511AC34",
+      "Timestamp": "2026-11-19 19:37:31",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261119-006",
+      "RefID": "PSN-20261119-006"
+    },
+    {
+      "MutationID": "M-91E2EBBA8F",
+      "Timestamp": "2026-11-19 19:46:50",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 1.0,
+      "Reason": "RETUR_KONSUMEN",
+      "Note": "Pembatalan PSN-20261119-006",
+      "RefID": "PSN-20261119-006"
+    },
+    {
+      "MutationID": "M-D49434F3E0",
+      "Timestamp": "2026-11-19 19:50:22",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-345E21F767",
+      "Timestamp": "2026-11-19 19:50:49",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-CF7CFEEF98",
+      "Timestamp": "2026-11-19 19:50:51",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-6A81B63927",
+      "Timestamp": "2026-11-19 19:51:13",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 10.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-B88DBF198C",
+      "Timestamp": "2026-11-19 19:51:38",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-CB2751B3CF",
+      "Timestamp": "2026-11-19 19:51:54",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-78478A82C7",
+      "Timestamp": "2026-11-19 19:52:08",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 10.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-823384713D",
+      "Timestamp": "2026-11-19 19:52:24",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 9.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-65EA53CA31",
+      "Timestamp": "2026-11-19 19:52:46",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 10.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-A160246AC0",
+      "Timestamp": "2026-11-19 19:52:59",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 1.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-84D3BB0309",
+      "Timestamp": "2026-11-19 19:53:11",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 11.0,
+      "Reason": "RESTOCK_DAPUR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-3D1080521A",
+      "Timestamp": "2026-11-19 19:53:23",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 10.0,
+      "Reason": "SAMPLE_BAZAR",
+      "Note": null,
+      "RefID": null
+    },
+    {
+      "MutationID": "M-7AC2CC16A7",
+      "Timestamp": "2026-11-19 21:26:46",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 2.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261119-007",
+      "RefID": "PSN-20261119-007"
+    },
+    {
+      "MutationID": "M-E2E032BF27",
+      "Timestamp": "2026-11-20 06:49:27",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-001",
+      "RefID": "PSN-20261120-001"
+    },
+    {
+      "MutationID": "M-F2A949B9AA",
+      "Timestamp": "2026-11-20 08:31:36",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-002",
+      "RefID": "PSN-20261120-002"
+    },
+    {
+      "MutationID": "M-50DE0BAE8D",
+      "Timestamp": "2026-11-20 08:31:51",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-003",
+      "RefID": "PSN-20261120-003"
+    },
+    {
+      "MutationID": "M-601BA83E36",
+      "Timestamp": "2026-11-20 08:33:19",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "MASUK",
+      "Amount": 1.0,
+      "Reason": "RETUR_KONSUMEN",
+      "Note": "Pembatalan PSN-20261119-004",
+      "RefID": "PSN-20261119-004"
+    },
+    {
+      "MutationID": "M-AEBDB8AC78",
+      "Timestamp": "2026-11-20 08:54:14",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-004",
+      "RefID": "PSN-20261120-004"
+    },
+    {
+      "MutationID": "M-E7C080678C",
+      "Timestamp": "2026-11-20 18:37:18",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-005",
+      "RefID": "PSN-20261120-005"
+    },
+    {
+      "MutationID": "M-BE74863249",
+      "Timestamp": "2026-11-20 18:37:37",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-006",
+      "RefID": "PSN-20261120-006"
+    },
+    {
+      "MutationID": "M-D1AD3FCEF5",
+      "Timestamp": "2026-11-20 18:37:58",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-007",
+      "RefID": "PSN-20261120-007"
+    },
+    {
+      "MutationID": "M-74DA897EA8",
+      "Timestamp": "2026-11-20 18:38:12",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-008",
+      "RefID": "PSN-20261120-008"
+    },
+    {
+      "MutationID": "M-A697A94470",
+      "Timestamp": "2026-11-20 18:38:23",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-009",
+      "RefID": "PSN-20261120-009"
+    },
+    {
+      "MutationID": "M-A60EB155EA",
+      "Timestamp": "2026-11-20 18:38:39",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261120-010",
+      "RefID": "PSN-20261120-010"
+    },
+    {
+      "MutationID": "M-C59B2EBEA6",
+      "Timestamp": "2026-11-21 07:25:12",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261121-001",
+      "RefID": "PSN-20261121-001"
+    },
+    {
+      "MutationID": "M-C0425F616F",
+      "Timestamp": "2026-11-21 07:25:28",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261121-002",
+      "RefID": "PSN-20261121-002"
+    },
+    {
+      "MutationID": "M-228A0E51F5",
+      "Timestamp": "2026-11-21 07:31:29",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 2.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261121-003",
+      "RefID": "PSN-20261121-003"
+    },
+    {
+      "MutationID": "M-2C8A3E5A5A",
+      "Timestamp": "2026-11-24 17:27:46",
+      "ProductID": "P-C5B5F35013",
+      "ProductName": "Seblak Kering Mix",
+      "Type": "KELUAR",
+      "Amount": 1.0,
+      "Reason": "PENJUALAN_POS",
+      "Note": "Order PSN-20261124-001",
+      "RefID": "PSN-20261124-001"
+    }
+  ],
+  "Shifts": [
+    {
+      "ShiftID": "S-189178B515",
+      "Name": "Shift 1",
+      "Cashier": "nico",
+      "StartTime": "2026-11-19 18:28:08",
+      "EndTime": null,
+      "ModalAwal": 0.0,
+      "Status": "BERJALAN",
+      "Omzet": 116000.0,
+      "TrxCount": 21.0,
+      "SelisihKas": 0.0
+    }
+  ],
+  "Settings": [
+    {
+      "Key": "STORE_NAME",
+      "Value": "Pedas 7K Express"
+    },
+    {
+      "Key": "ORDER_SEQ_DATE",
+      "Value": "20261124"
+    },
+    {
+      "Key": "ORDER_SEQ_NO",
+      "Value": "1"
+    }
+  ],
+  "pesanan": [],
+  "laporan": [
+    {
+      "Keterangan": "Total Pendapatan Lunas",
+      "Total": "#ERROR!"
+    },
+    {
+      "Keterangan": "Total Belum Lunas (Piutang)",
+      "Total": "#ERROR!"
+    }
+  ]
+}
